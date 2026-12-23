@@ -575,6 +575,42 @@
       }
     ]
   },
+  "Baltimore Ravens@Cincinnati Bengals_2027-01-01": {
+    "moneyline": [
+      {
+        "name": "Baltimore Ravens",
+        "price": 266
+      },
+      {
+        "name": "Cincinnati Bengals",
+        "price": -329
+      }
+    ],
+    "spread": [
+      {
+        "name": "Baltimore Ravens",
+        "point": 7.0,
+        "price": -115
+      },
+      {
+        "name": "Cincinnati Bengals",
+        "point": -7.0,
+        "price": -104
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 50.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 50.5,
+        "price": -110
+      }
+    ]
+  },
   "Baltimore Ravens@Cleveland Browns_2026-10-18": {
     "moneyline": [
       {
@@ -859,6 +895,42 @@
       {
         "name": "Under",
         "point": 52.5,
+        "price": -110
+      }
+    ]
+  },
+  "Buffalo Bills@Miami Dolphins_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Buffalo Bills",
+        "price": -1600
+      },
+      {
+        "name": "Miami Dolphins",
+        "price": 900
+      }
+    ],
+    "spread": [
+      {
+        "name": "Buffalo Bills",
+        "point": -15.5,
+        "price": -110
+      },
+      {
+        "name": "Miami Dolphins",
+        "point": 15.5,
+        "price": -110
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 46.5,
+        "price": -109
+      },
+      {
+        "name": "Under",
+        "point": 46.5,
         "price": -110
       }
     ]
@@ -2447,6 +2519,42 @@
       }
     ]
   },
+  "Denver Broncos@New England Patriots_2027-01-04": {
+    "moneyline": [
+      {
+        "name": "Denver Broncos",
+        "price": -172
+      },
+      {
+        "name": "New England Patriots",
+        "price": 145
+      }
+    ],
+    "spread": [
+      {
+        "name": "Denver Broncos",
+        "point": -3.5,
+        "price": -104
+      },
+      {
+        "name": "New England Patriots",
+        "point": 3.5,
+        "price": -115
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 39.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 39.5,
+        "price": -110
+      }
+    ]
+  },
   "Denver Broncos@New York Jets_2026-12-13": {
     "moneyline": [
       {
@@ -2695,6 +2803,42 @@
       {
         "name": "Under",
         "point": 49.5,
+        "price": -110
+      }
+    ]
+  },
+  "Detroit Lions@Chicago Bears_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Chicago Bears",
+        "price": -181
+      },
+      {
+        "name": "Detroit Lions",
+        "price": 152
+      }
+    ],
+    "spread": [
+      {
+        "name": "Chicago Bears",
+        "point": -3.5,
+        "price": -110
+      },
+      {
+        "name": "Detroit Lions",
+        "point": 3.5,
+        "price": -110
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 52.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 52.5,
         "price": -110
       }
     ]
@@ -3059,6 +3203,42 @@
       }
     ]
   },
+  "Houston Texans@Green Bay Packers_2027-01-05": {
+    "moneyline": [
+      {
+        "name": "Green Bay Packers",
+        "price": -217
+      },
+      {
+        "name": "Houston Texans",
+        "price": 181
+      }
+    ],
+    "spread": [
+      {
+        "name": "Green Bay Packers",
+        "point": -4.5,
+        "price": -110
+      },
+      {
+        "name": "Houston Texans",
+        "point": 4.5,
+        "price": -110
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 46.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 46.5,
+        "price": -109
+      }
+    ]
+  },
   "Houston Texans@Indianapolis Colts_2026-09-27": {
     "moneyline": [
       {
@@ -3307,6 +3487,42 @@
       {
         "name": "Under",
         "point": 46.5,
+        "price": -110
+      }
+    ]
+  },
+  "Indianapolis Colts@Cleveland Browns_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Cleveland Browns",
+        "price": -253
+      },
+      {
+        "name": "Indianapolis Colts",
+        "price": 209
+      }
+    ],
+    "spread": [
+      {
+        "name": "Cleveland Browns",
+        "point": -6.0,
+        "price": -110
+      },
+      {
+        "name": "Indianapolis Colts",
+        "point": 6.0,
+        "price": -109
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 40.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 40.5,
         "price": -110
       }
     ]
@@ -4067,6 +4283,42 @@
       }
     ]
   },
+  "Kansas City Chiefs@Los Angeles Chargers_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Kansas City Chiefs",
+        "price": -440
+      },
+      {
+        "name": "Los Angeles Chargers",
+        "price": 344
+      }
+    ],
+    "spread": [
+      {
+        "name": "Kansas City Chiefs",
+        "point": -7.5,
+        "price": -110
+      },
+      {
+        "name": "Los Angeles Chargers",
+        "point": 7.5,
+        "price": -110
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 45.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 45.5,
+        "price": -110
+      }
+    ]
+  },
   "Kansas City Chiefs@Los Angeles Rams_2026-12-04": {
     "moneyline": [
       {
@@ -4172,6 +4424,42 @@
         "name": "Under",
         "point": 44.5,
         "price": -110
+      }
+    ]
+  },
+  "Las Vegas Raiders@Arizona Cardinals_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Arizona Cardinals",
+        "price": 137
+      },
+      {
+        "name": "Las Vegas Raiders",
+        "price": -163
+      }
+    ],
+    "spread": [
+      {
+        "name": "Arizona Cardinals",
+        "point": 3.0,
+        "price": -110
+      },
+      {
+        "name": "Las Vegas Raiders",
+        "point": -3.0,
+        "price": -109
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 45.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 45.5,
+        "price": -109
       }
     ]
   },
@@ -4931,6 +5219,42 @@
       }
     ]
   },
+  "Los Angeles Rams@Tampa Bay Buccaneers_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Los Angeles Rams",
+        "price": -205
+      },
+      {
+        "name": "Tampa Bay Buccaneers",
+        "price": 171
+      }
+    ],
+    "spread": [
+      {
+        "name": "Los Angeles Rams",
+        "point": -4.5,
+        "price": -109
+      },
+      {
+        "name": "Tampa Bay Buccaneers",
+        "point": 4.5,
+        "price": -110
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 42.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 42.5,
+        "price": -110
+      }
+    ]
+  },
   "Los Angeles Rams@Washington Commanders_2026-11-08": {
     "moneyline": [
       {
@@ -5399,6 +5723,42 @@
       }
     ]
   },
+  "Minnesota Vikings@New York Jets_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Minnesota Vikings",
+        "price": -202
+      },
+      {
+        "name": "New York Jets",
+        "price": 169
+      }
+    ],
+    "spread": [
+      {
+        "name": "Minnesota Vikings",
+        "point": -3.5,
+        "price": -114
+      },
+      {
+        "name": "New York Jets",
+        "point": 3.5,
+        "price": -105
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 42.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 42.5,
+        "price": -110
+      }
+    ]
+  },
   "Minnesota Vikings@San Francisco 49ers_2026-11-23": {
     "moneyline": [
       {
@@ -5759,6 +6119,42 @@
       }
     ]
   },
+  "New Orleans Saints@Atlanta Falcons_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Atlanta Falcons",
+        "price": -119
+      },
+      {
+        "name": "New Orleans Saints",
+        "price": 100
+      }
+    ],
+    "spread": [
+      {
+        "name": "Atlanta Falcons",
+        "point": -1.5,
+        "price": -105
+      },
+      {
+        "name": "New Orleans Saints",
+        "point": 1.5,
+        "price": -114
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 45.5,
+        "price": -105
+      },
+      {
+        "name": "Under",
+        "point": 45.5,
+        "price": -114
+      }
+    ]
+  },
   "New Orleans Saints@Baltimore Ravens_2026-09-20": {
     "moneyline": [
       {
@@ -5972,6 +6368,42 @@
         "name": "Under",
         "point": 42.5,
         "price": -109
+      }
+    ]
+  },
+  "New York Giants@Dallas Cowboys_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Dallas Cowboys",
+        "price": -143
+      },
+      {
+        "name": "New York Giants",
+        "price": 121
+      }
+    ],
+    "spread": [
+      {
+        "name": "Dallas Cowboys",
+        "point": -2.5,
+        "price": -115
+      },
+      {
+        "name": "New York Giants",
+        "point": 2.5,
+        "price": -104
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 52.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 52.5,
+        "price": -110
       }
     ]
   },
@@ -6623,6 +7055,42 @@
       }
     ]
   },
+  "Philadelphia Eagles@San Francisco 49ers_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Philadelphia Eagles",
+        "price": 900
+      },
+      {
+        "name": "San Francisco 49ers",
+        "price": -1600
+      }
+    ],
+    "spread": [
+      {
+        "name": "Philadelphia Eagles",
+        "point": 16.5,
+        "price": -110
+      },
+      {
+        "name": "San Francisco 49ers",
+        "point": -16.5,
+        "price": -110
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 46.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 46.5,
+        "price": -110
+      }
+    ]
+  },
   "Philadelphia Eagles@Tennessee Titans_2026-09-20": {
     "moneyline": [
       {
@@ -6947,6 +7415,42 @@
       }
     ]
   },
+  "Pittsburgh Steelers@Tennessee Titans_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Pittsburgh Steelers",
+        "price": -139
+      },
+      {
+        "name": "Tennessee Titans",
+        "price": 118
+      }
+    ],
+    "spread": [
+      {
+        "name": "Pittsburgh Steelers",
+        "point": -2.5,
+        "price": -110
+      },
+      {
+        "name": "Tennessee Titans",
+        "point": 2.5,
+        "price": -110
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 41.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 41.5,
+        "price": -110
+      }
+    ]
+  },
   "San Francisco 49ers@Atlanta Falcons_2026-10-25": {
     "moneyline": [
       {
@@ -7195,6 +7699,42 @@
       {
         "name": "Under",
         "point": 41.5,
+        "price": -110
+      }
+    ]
+  },
+  "Seattle Seahawks@Carolina Panthers_2027-01-03": {
+    "moneyline": [
+      {
+        "name": "Carolina Panthers",
+        "price": 161
+      },
+      {
+        "name": "Seattle Seahawks",
+        "price": -192
+      }
+    ],
+    "spread": [
+      {
+        "name": "Carolina Panthers",
+        "point": 3.5,
+        "price": -110
+      },
+      {
+        "name": "Seattle Seahawks",
+        "point": -3.5,
+        "price": -110
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 46.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 46.5,
         "price": -110
       }
     ]
@@ -7952,6 +8492,42 @@
         "name": "Under",
         "point": 50.5,
         "price": -112
+      }
+    ]
+  },
+  "Washington Commanders@Jacksonville Jaguars_2027-01-02": {
+    "moneyline": [
+      {
+        "name": "Jacksonville Jaguars",
+        "price": -429
+      },
+      {
+        "name": "Washington Commanders",
+        "price": 336
+      }
+    ],
+    "spread": [
+      {
+        "name": "Jacksonville Jaguars",
+        "point": -7.5,
+        "price": -114
+      },
+      {
+        "name": "Washington Commanders",
+        "point": 7.5,
+        "price": -105
+      }
+    ],
+    "total": [
+      {
+        "name": "Over",
+        "point": 46.5,
+        "price": -110
+      },
+      {
+        "name": "Under",
+        "point": 46.5,
+        "price": -109
       }
     ]
   },
